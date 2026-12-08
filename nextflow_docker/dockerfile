@@ -1,0 +1,17 @@
+# after running make install on the plugin, copy it into the repo
+#mkdir -p nextflow_docker/plugins
+#cp -r ~/.nextflow/plugins/nf-ws-events-0.1.0 \
+
+
+FROM nextflow/nextflow:26.10.0
+
+USER root
+
+# Create Nextflow's default plugin directory
+RUN mkdir -p /root/.nextflow/plugins
+
+# Copy the locally installed plugin
+COPY nextflow_docker/plugins/nf-ws-events-0.1.0 \
+     /root/.nextflow/plugins/nf-ws-events-0.1.0
+
+WORKDIR /workspace

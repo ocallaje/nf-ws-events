@@ -1,0 +1,3 @@
+websockets.plugin.WsEventsFactory
+websockets.plugin.WsEventsConfig
+websockets.plugin.WsEventsExtension

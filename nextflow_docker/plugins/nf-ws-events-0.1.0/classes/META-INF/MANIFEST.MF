@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+Plugin-Id: nf-ws-events
+Plugin-Version: 0.1.0
+Plugin-Requires: >=26.10.0
+Plugin-Class: websockets.plugin.WsEventsPlugin
+Plugin-Provider: websockets
+
